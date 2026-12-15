@@ -25,7 +25,7 @@ const kitData = {
    "Herd battle"
   ],
   [
-   "../assets/valley.png?v=meadow3",
+   "../assets/valley.png?v=topview4",
    "DinoLike-Key-Art.png",
    "대표 일러스트",
    "Key art"
@@ -77,5 +77,5 @@ const kitData = {
    "Contact"
   ]
  ],
- "mb": "4.9"
+ "mb": "4.6"
 };

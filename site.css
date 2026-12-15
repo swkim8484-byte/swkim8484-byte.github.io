@@ -61,7 +61,7 @@ footer{background:#0c0b19;border-top:1px solid #ffffff12}
 .fine img{width:32px;height:32px}
 .fine a:last-child{margin-left:auto}
 .valley{background:#cadd77;color:var(--ink);min-height:clamp(560px,44.5vw,820px)}
-.valley .scenery{background-image:url(assets/meadow-herd.webp);background-position:86% center}
+.valley .scenery{background-image:url(assets/meadow-herd.webp?v=topview4);background-position:86% center}
 .valley::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 44% 62% at 15% 52%,#fffde6dd 0%,#fffde6bc 46%,#fffde600 83%);z-index:-1}
 .valley .copy{width:48%;padding:50px 0 73px}
 .valley h1{margin-left:-.9vw;width:min(98%,575px)}
