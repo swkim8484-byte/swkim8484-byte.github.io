@@ -202,8 +202,18 @@ body[data-page="studio"] .lang [aria-current]{color:#fff}
 .filters button{color:#655a73;border-radius:80px;min-height:42px;padding:7px 21px;font-weight:600;font-size:16px}
 .filters [aria-pressed="true"]{background:#261641;color:white;box-shadow:0 3px 6px #27164d0b}
 .filters button[aria-pressed="false"]:hover{background:#e9e3fa;color:#341857}
-.works{margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:49px clamp(20px,2.1vw,32px);list-style:none}
-.works li{min-width:0}
+.projects,.works{margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:49px clamp(20px,2.1vw,32px);list-style:none}
+.projects li,.works li{min-width:0}
+#in-development{background:white;padding-bottom:clamp(44px,4.5vw,72px)}
+.projects .workpic,.work-detail .art-orbit,.work-detail .art-dj{aspect-ratio:1.58}
+.art-dj>img{object-position:50% 42%}
+.projects .workhead{margin-top:20px}
+.projects .workhead strong{font-size:clamp(21px,1.9vw,29px)}
+.projects .lead{text-wrap:balance}
+@media(max-width:740px){
+ .projects{grid-template-columns:1fr;gap:32px}
+ .projects .workhead{margin-top:14px}
+}
 .work{display:block;text-align:left;width:100%;color:inherit}
 .workpic{isolation:isolate;position:relative;overflow:hidden;display:flex;aspect-ratio:1.94;width:100%;border-radius:19px;align-items:center;justify-content:center;background:#e4d5ff;transition:transform .24s ease,box-shadow .36s ease}
 .workpic>img{width:100%;height:100%;object-fit:cover;display:block}
@@ -213,10 +223,8 @@ body[data-page="studio"] .lang [aria-current]{color:#fff}
 :lang(ko) .workhead strong{font-family:var(--font),Pret,sans-serif}
 .workhead svg{height:21px;width:21px;color:#453555;transition:transform .23s}
 .work:hover .workhead svg{transform:translate(2px,-2px);color:var(--purple)}
-.workhead small{margin-right:auto;font:600 12px/1.45 var(--body);color:#6c41aa;border-radius:7px;padding:4px 9px;background:#eee4fc}
 .lead{display:block;color:#665d76;font-size:clamp(15px,1.125vw,17px);letter-spacing:-.014em;line-height:1.58;margin-top:7px;text-wrap:pretty}
 .art-dinolike>img:first-child{object-position:82%}
-.art-dinolike .logotype{position:absolute;left:4%;width:43%;height:auto;top:31%;object-fit:contain}
 .art-tetra{background:#190836}
 .art-tetra>img{object-position:50%}
 .stripart{display:grid;grid-template-columns:repeat(3,33%);padding:3%;background:#ffd7e7}

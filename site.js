@@ -21,7 +21,7 @@ const close=svg('<path d="m5 5 14 14M19 5 5 19"/>');
 const burger=svg('<path d="M3 6h18M3 12h18M3 18h18"/>');
 const globe=svg('<circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4" ry="9.7"/><path d="M2.5 12h19"/>');
 const brand=`<a class="brand" href="${studio}" aria-label="GlowPulse"><img src="${path}pulse.svg" alt="" width="44" height="44">GlowPulse</a>`;
-const links=press?`<a href="${studio}#works">${txt('All work','전체 작품')}</a><a href="index.html${lang}">DinoLike</a><a href="press.html${lang}" aria-current="page">${txt('Press kit','프레스킷')}</a>`:game?`<a href="${studio}#works">${txt('All work','전체 작품')}</a><a href="#herd">${txt('Dinosaurs','공룡 소개')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a class="nav-kit" href="press.html${lang}">${txt('Press kit','프레스킷')}</a>`:`<a href="#works">${txt('Work','작품')}</a><a href="#about">${txt('Studio','스튜디오')}</a>`;
+const links=press?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="index.html${lang}">DinoLike</a><a href="press.html${lang}" aria-current="page">${txt('Press kit','프레스킷')}</a>`:game?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="#herd">${txt('Dinosaurs','공룡 소개')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a class="nav-kit" href="press.html${lang}">${txt('Press kit','프레스킷')}</a>`:`<a href="#in-development">${txt('In development','개발 중')}</a><a href="#works">${txt('Work','작품')}</a><a href="#about">${txt('Studio','스튜디오')}</a>`;
 const header=`<header><div class="wrap top">${brand}<nav id="mainNav" aria-label="${txt('Main','주 메뉴')}">${links}<a href="#contact" class="mobile-contact">${txt('Contact','문의')}</a></nav>
 <div class="tools"><div class="lang">${globe}<a class="switch" href="?lang=en" lang="en" ${ko?'':'aria-current="true"'}>EN</a><span></span><a class="switch" href="?lang=ko" lang="ko" ${ko?'aria-current="true"':''}>KO</a></div>
 <a class="contact-link" href="#contact">${txt('Contact','문의하기')} ${upRight}</a>
@@ -38,20 +38,24 @@ const workPic=w=>{
  const isSet=w.kind==='sticker';
  const still=w.id==='seolginyang'?'nyang.png':null;
  const images=w.images.map((im,i)=>`<img src="${path}works/${im}" alt="" draggable="false" ${still?'class="moving"':''}>`).join('');
- return `<span class="workpic art-${w.id} ${isSet?'stripart':''} ${w.shade?'edition':''}" ${w.shade?`style="--tile:${w.shade}"`:""}>${images}${still?`<img class="no-motion" alt="" src="${path}works/${still}">`:''}${w.dev?logo:''}${w.id==='catdiary'?'<b>My Cat<br>Diary</b>':''}${w.id==='brick'?'<b>Cozy<br>Brick</b>':''}</span>`
+ return `<span class="workpic art-${w.id} ${isSet?'stripart':''} ${w.shade?'edition':''}" ${w.shade?`style="--tile:${w.shade}"`:""}>${images}${still?`<img class="no-motion" alt="" src="${path}works/${still}">`:''}${w.id==='catdiary'?'<b>My Cat<br>Diary</b>':''}${w.id==='brick'?'<b>Cozy<br>Brick</b>':''}</span>`
 };
-const lnk=w=>`<span class="workhead"><strong>${label(w.name)}</strong>${w.dev?`<small>${txt('In development','개발 중')}</small>`:''}${w.dev?arrow:upRight}</span><span class="lead">${label(w.lead)}</span>`;
-const workCard=w=>`<li data-kind="${w.kind}">${w.dev?`<a class="work" href="${dino}">${workPic(w)}${lnk(w)}</a>`:`<button class="work" data-piece="${w.id}" aria-haspopup="dialog">${workPic(w)}${lnk(w)}</button>`}</li>`;
+const lnk=w=>`<span class="workhead"><strong>${label(w.name)}</strong>${w.id==='dinolike'?arrow:upRight}</span><span class="lead">${label(w.lead)}</span>`;
+const workCard=w=>`<li data-kind="${w.kind}">${w.id==='dinolike'?`<a class="work" href="${dino}">${workPic(w)}${lnk(w)}</a>`:`<button class="work" data-piece="${w.id}" aria-haspopup="dialog">${workPic(w)}${lnk(w)}</button>`}</li>`;
 const stars=svg('<path stroke="none" fill="currentColor" d="M12 0 Q13.4 10.6 24 12 Q13.4 13.4 12 24 Q10.6 13.4 0 12 Q10.6 10.6 12 0Z"/>');
 const home=game?'':`<main class="studiohome">
 <section class="intro" aria-labelledby="manifest"><div class="wrap">
 <div class="sweep"><div class="signal">${svg('<path d="M0 12h11l4-6 6 15 7-19 5 13 4-5 3 2h10"/>','0 0 50 24')} GLOWPULSE STUDIO</div>
 <h1 id="manifest">${txt('Your kind of fun.', '마음이 뛰는 순간은')}<br><em>${txt('Your own beat.','저마다 다르니까.')}</em></h1>
 <p class="motto" lang="en">Where Ideas Glow, Fun Pulses.</p>
-<a class="browse" href="#works">${txt('Explore our work','작품 둘러보기')} ${down}</a></div>
+<a class="browse" href="#in-development">${txt('Explore our work','작품 둘러보기')} ${down}</a></div>
 <div class="cast"><img src="assets/studio.png" alt="${txt('The Cozy Kitty cat, DinoDoku dinosaur, Seolgi and Happy Slime floating around the Tetra Block planet.','테트라 블록 행성 위에 모인 코지 키티, 디노도쿠, 설기와 해피슬라임')}"></div></div></section>
+<section id="in-development" class="shelf" aria-labelledby="development-title"><div class="wrap">
+<div class="shelf-head"><h2 id="development-title">${txt('In development','개발 중인 게임')}<i>${stars}</i></h2></div>
+<ul class="projects">${inDevelopment.map(workCard).join('')}</ul>
+</div></section>
 <section id="works" class="shelf"><div class="wrap">
-<div class="shelf-head"><h2>${txt('Our work','작품 모아보기')}<i>${stars}</i></h2>
+<div class="shelf-head"><h2>${txt('More work','다른 작품')}<i>${stars}</i></h2>
 <div class="filters" role="group" aria-label="${txt('Filter work','종류별로 보기')}">${Object.entries(types).map(([k,t])=>`<button aria-pressed="${k==='all'}" data-show="${k}">${label(t)}<small>${k==="all"?portfolio.length:portfolio.filter(w=>w.kind===k).length}</small></button>`).join('')}</div></div>
 <ul class="works"></ul><div class="pagination" role="group" aria-label="${txt('Browse pages','작품 페이지')}"></div>
 </div></section>
@@ -159,7 +163,6 @@ if(!game){
    Array.from({length:count},(_,i)=>`<button data-page="${i+1}" aria-label="${txt('Page '+(i+1),(i+1)+'페이지')}" ${current===i+1?'aria-current="page"':''}>${i+1}</button>`).join('')+
    `<button data-page="${current+1}" aria-label="${txt('Next page','다음 페이지')}" ${current===count?'disabled':''}>${arrow}</button>`;
    all('.pagination button').forEach(b=>b.onclick=()=>filter(which,Number(b.dataset.page),true));
-   all('[data-piece]').forEach(el=>el.onclick=()=>showPiece(el.dataset.piece));
    if(jump){
      const anchor=pageURL(mode,current);
      if(location.hash!==anchor)location.replace(anchor);
@@ -182,10 +185,12 @@ if(!game){
  };
 
  const showPiece=id=>{
-   const w=portfolio.find(o=>o.id===id);
-   if(!w||w.dev)return;
-   const pages=portfolio.filter(o=>!o.dev&&(which==='all'||which===o.kind)), i=pages.indexOf(w);
-   piece.innerHTML=workPic(w)+`<div class="readwork"><div class="kind">${label(types[w.kind])}</div><h2 id="work-title">${label(w.name)}</h2><p>${label(w.about)}</p>
+   const project=inDevelopment.find(o=>o.id===id);
+   const w=project||portfolio.find(o=>o.id===id);
+   if(!w)return;
+   const pages=project?[]:portfolio.filter(o=>which==='all'||which===o.kind), i=pages.indexOf(w);
+   const kind=project?txt('In development · ','개발 중 · ')+label(w.genre):label(types[w.kind]);
+   piece.innerHTML=workPic(w)+`<div class="readwork"><div class="kind">${kind}</div><h2 id="work-title">${label(w.name)}</h2><p>${label(w.about)}</p>
    ${w.links?`<div class="markets">${w.links.map(([store,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${store} ${upRight}</a>`).join('')}</div>`:''}
    ${pages.length>1?`<div class="cycle"><button data-nav="-1">${arrow} ${txt('Previous','이전 작품')}</button><button data-nav="1">${txt('Next','다음 작품')} ${arrow}</button></div>`:''}</div>`;
    all('[data-nav]').forEach(el=>el.onclick=()=>showPiece(pages[(i+Number(el.dataset.nav)+pages.length)%pages.length].id));
@@ -193,6 +198,10 @@ if(!game){
    dialog.scrollTop=0;
    q('.x-detail').focus({preventScroll:true});
  };
+ q('.studiohome').addEventListener('click',e=>{
+   const button=e.target.closest('button[data-piece]');
+   if(button)showPiece(button.dataset.piece);
+ });
  boot();
  dialog.addEventListener('close',()=>piece.replaceChildren());
  dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
