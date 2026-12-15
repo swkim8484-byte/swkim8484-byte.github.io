@@ -1,5 +1,5 @@
 const inDevelopment = [
-  {"id":"dinolike","kind":"game","images":["../valley.png?v=herd2"],"name":["DinoLike","디노라이크"],"lead":["Build a herd of dinosaurs and lead the hunt.","저마다 다르게 싸우는 공룡을 모아 함께 사냥해요."],"slug":"dinolike"},
+  {"id":"dinolike","kind":"game","images":["../meadow-herd.webp"],"name":["DinoLike","디노라이크"],"lead":["Build a herd of dinosaurs and lead the hunt.","저마다 다르게 싸우는 공룡을 모아 함께 사냥해요."],"slug":"dinolike"},
   {"id":"orbit","kind":"game","images":["girl-in-orbit.webp"],"name":["GIRL IN ORBIT","궤도 소녀"],"lead":["Share a quiet study session with a girl in orbit.","지구를 관측하는 소녀와 나란히 집중해요."],"slug":"girl-in-orbit"},
   {"id":"dj","kind":"game","images":["dj-ballz-blast.png"],"name":"DJ Ballz Blast","lead":["Bounce balls off bricks and build a beat.","공이 벽돌을 깨뜨릴 때마다 비트가 쌓여요."],"slug":"dj-ballz-blast"}
 ];

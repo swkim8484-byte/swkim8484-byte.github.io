@@ -93,8 +93,8 @@ const pressPage=()=>{
  <section class="kit-intro"><div class="wrap">
  <div class="kit-words">${back}<h1>${txt('DinoLike Press Kit','디노라이크 프레스킷')}</h1>
  <div class="kit-facts">${copy[2]}</div><p>${txt('Pick your herd, lead the hunt, and evolve your dinosaurs together. Each species brings a different tactic to the fight.','공룡마다 싸우는 방식이 다릅니다. 나만의 무리를 꾸리고 사냥을 지휘하며, 유전자를 강화해 같은 종의 공룡을 함께 키우세요.')}</p>
- <a class="action kit-zip" href="media/DinoLike-Press-Kit.zip?v=herd2" download="DinoLike-Press-Kit.zip">${downloadIcon} ${txt('Download press kit','프레스킷 전체 받기')} <small>ZIP · ${mb} MB</small></a></div>
- <figure><img src="../assets/valley.png?v=herd2" alt="${txt('Yellow, Green and Purple in a sunlit valley','햇살 가득한 계곡을 달리는 노랑이와 초록이, 보라')}"><figcaption>${row(4,'PNG')}</figcaption></figure></div></section>
+ <a class="action kit-zip" href="media/DinoLike-Press-Kit.zip?v=meadow3" download="DinoLike-Press-Kit.zip">${downloadIcon} ${txt('Download press kit','프레스킷 전체 받기')} <small>ZIP · ${mb} MB</small></a></div>
+ <figure><img src="../assets/meadow-herd.webp" alt="${txt('Yellow leads Green and Purple along a meadow path','대장 노랑이를 따라 초원길을 달리는 초록이와 보라')}"><figcaption>${row(4,'PNG')}</figcaption></figure></div></section>
  <section class="kit-files wrap">
  <h2>${flower} ${txt('Screenshots','게임 스크린샷')}</h2>
  <p class="hint">${txt('Captured during development','개발 중인 게임 화면')} · 1920 × 1080</p>

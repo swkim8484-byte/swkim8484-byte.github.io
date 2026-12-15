@@ -60,15 +60,15 @@ footer{background:#0c0b19;border-top:1px solid #ffffff12}
 .fine .brand{font-size:21px;letter-spacing:-.9px;gap:7px}
 .fine img{width:32px;height:32px}
 .fine a:last-child{margin-left:auto}
-.valley{background:#96e3ff;color:var(--ink);min-height:clamp(560px,44.5vw,820px)}
-.valley .scenery{background-image:url(assets/valley.png?v=herd2);background-position:86% center;image-rendering:pixelated}
-.valley::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 44% 56% at 17% 55%,#fffde6e8 0%,#fffde6cb 50%,#fffde600 86%);z-index:-1}
+.valley{background:#cadd77;color:var(--ink);min-height:clamp(560px,44.5vw,820px)}
+.valley .scenery{background-image:url(assets/meadow-herd.webp);background-position:86% center}
+.valley::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 44% 62% at 15% 52%,#fffde6dd 0%,#fffde6bc 46%,#fffde600 83%);z-index:-1}
 .valley .copy{width:48%;padding:50px 0 73px}
 .valley h1{margin-left:-.9vw;width:min(98%,575px)}
 .logotype{width:100%;display:block;image-rendering:pixelated}
 .valley h2{margin:19px 0 11px;font-size:clamp(30px,2.62vw,44px);letter-spacing:-.045em}
 :lang(ko) .valley h2{margin-top:25px;letter-spacing:-.025em}
-.valley p{color:#1f4538;max-width:min(99%,481px);font-size:clamp(17px,1.35vw,22px);line-height:1.56;}
+.valley p{word-break:keep-all;text-wrap:balance;color:#1f4538;max-width:min(99%,481px);font-size:clamp(17px,1.35vw,22px);line-height:1.56;}
 .valley .action{background:#173f33;color:#fffdec;box-shadow:0 4px 0 #0c281f;gap:13px}
 .valley .action svg{color:#ffdb53;width:17px}
 .herd-link{font-size:17px;gap:10px;color:#143c30;font-weight:700;text-shadow:0 0 12px #ffffda,0 0 4px #ffffda;padding:12px 0}
@@ -121,12 +121,12 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:1120px){
 :root{--g:5.5vw}.top{height:74px}.brand{font-size:25px}.tools{gap:20px}.lang{gap:8px}
 .hero{min-height:540px}.evening .scenery{background-position:58% center}.evening:before{background:linear-gradient(90deg,#100d2aef 0%,#100d2a88 39%,transparent 65%)}
-.valley::before{background:radial-gradient(ellipse 48% 64% at 17% 54%,#fffce9f2,#fff9d3df 54%,#fff9d300 79%)}
-.valley{min-height:max(445px,49vw)}.valley .scenery{background-position:97% center}.valley .copy{width:46%}.valley .action,.action{font-size:16px;min-height:51px;padding:0 21px}.valley .actions{gap:22px}.valley p{max-width:98%}.spot,.reel{gap:5%}.strip{gap:17px}
+.valley::before{background:radial-gradient(ellipse 45% 74% at 14% 54%,#fffce9e0,#fff9d3ca 54%,#fff9d300 79%)}
+.valley{min-height:max(445px,49vw)}.valley .scenery{background-position:75% center}.valley .copy{width:46%}.valley .action,.action{font-size:16px;min-height:51px;padding:0 21px}.valley .actions{gap:22px}.valley p{max-width:91%}.spot,.reel{gap:5%}.strip{gap:17px}
 }
 @media(max-width:910px){
 :root{--g:5vw}.brand{font-size:23px}.brand img{width:36px;height:36px}nav{gap:22px;left:48%}nav a{font-size:14px}.lang svg{display:none}.tools{gap:15px}.contact-link{padding:10px 13px;font-size:14px}.copy p{font-size:16px}.evening h1,:lang(ko) .evening h1{font-size:5.55vw}
-.valley{min-height:50vw;background:#68d3ef}.valley .copy{padding:31px 0 42px}.valley .scenery{background-size:111% auto;background-position:100% bottom}.valley .actions{gap:16px}.valley .action{font-size:15px;padding:0 15px;gap:6px}.herd-link{font-size:15px;gap:4px}
+.valley{min-height:50vw;background:#cadd77}.valley .copy{padding:31px 0 42px}.valley .scenery{background-position:65% bottom}.valley .actions{gap:16px}.valley .action{font-size:15px;padding:0 15px;gap:6px}.herd-link{font-size:15px;gap:4px}
 .spot p,.reel p{font-size:16px}.reel{grid-template-columns:1.16fr 1fr}.details{gap:7px;font-size:13px}
 }
 @media(max-width:740px){
@@ -145,13 +145,13 @@ nav.open{display:grid}nav a{display:block;padding:12px 0;font-size:17px}nav a[ar
 .spot h2,.reel h2{margin:13px 0}.underlink{margin-top:17px}
 .collab{align-items:flex-start;flex-direction:column;gap:20px;padding:45px 0}
 .collab h2{margin-top:14px}.fine{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;padding:23px 0}.fine .brand{font-size:17px}.fine img{width:28px;height:28px}
-.valley{background:#b6edff}
+.valley{background:linear-gradient(#fffbe8,#e7f2b3 50%,#cadd77)}
 .valley .copy{text-align:center;padding:40px 0 0}.valley h1{margin:0 auto;width:min(96%,405px)}
 .valley h2,:lang(ko) .valley h2{font-size:clamp(23px,6vw,35px);margin:17px 0 10px}
-.valley p{margin:auto}.valley .actions{justify-content:center;gap:20px}
+.valley p{margin:auto;max-width:100%}.valley .actions{justify-content:center;gap:20px}
 .valley .action{font-size:15px;gap:9px;padding:0 18px}.valley .herd-link{font-size:15px;gap:6px;text-shadow:none}
-.valley .scenery{background-position:100% 50%;height:70vw;max-height:none;margin-top:0}
-.valley .scenery:after{content:'';position:absolute;inset:-1px 0 0;background:linear-gradient(180deg,#b6edff 0%,transparent 21%)}
+.valley .scenery{background-position:100% 50%;height:76vw;max-height:none;margin-top:0}
+.valley .scenery:after{content:'';position:absolute;inset:-1px 0 0;background:linear-gradient(180deg,#e7f2b3 0%,transparent 17%)}
 .bestiary{padding:38px 0 44px}.guide-title h2{font-size:31px;gap:13px}.guide-title h2 svg{width:16px}
 .picker{gap:1.7vw;margin:24px auto 12px}.pick{width:13.05vw;border-radius:13px;border-width:1.5px}.pick .sprite{width:86%}
 .specimen{flex-direction:column;gap:12px;margin-top:22px;min-height:0}.habitat{height:144px;width:156px}.habitat .sprite{width:125px}.bio{text-align:center;width:100%;max-width:455px;min-height:155px}.bio .eyebrow{justify-content:center}.bio h3{font-size:33px;margin:8px 0}.bio p{font-size:16px}
@@ -224,7 +224,7 @@ body[data-page="studio"] .lang [aria-current]{color:#fff}
 .workhead svg{height:21px;width:21px;color:#453555;transition:transform .23s}
 .work:hover .workhead svg{transform:translate(2px,-2px);color:var(--purple)}
 .lead{display:block;color:#665d76;font-size:clamp(15px,1.125vw,17px);letter-spacing:-.014em;line-height:1.58;margin-top:7px;text-wrap:pretty}
-.art-dinolike>img:first-child{object-position:100%;image-rendering:pixelated;transform:scale(1.12);transform-origin:96% 53%}
+.art-dinolike>img:first-child{object-position:100%;transform:scale(1.19);transform-origin:96% 51%}
 .art-tetra{background:#190836}
 .art-tetra>img{object-position:50%}
 .stripart{display:grid;grid-template-columns:repeat(3,33%);padding:3%;background:#ffd7e7}
