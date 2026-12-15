@@ -1,0 +1,125 @@
+/* Studio frame and media controls are shared with DinoLike. */
+.showcase{--accent:#ffe098;--shade:#c29150;--bg:#0e1a32;--sub:#c8d7ef;--tint:#132341;color:#fff}
+.showcase .wrap{max-width:1290px}
+.opening{position:relative;isolation:isolate;overflow:hidden}
+.opening .wrap{display:flex;align-items:center;min-height:clamp(585px,47vw,790px)}
+.introduction{width:51%;padding:70px 0 83px;position:relative;z-index:1}
+.category{display:flex;align-items:center;gap:10px;font:600 15px/1.5 var(--body);color:var(--accent)}
+.category span{display:block;width:8px;height:8px;background:currentColor;border-radius:50%;box-shadow:0 0 13px currentColor}
+.category em{font-style:normal}
+.introduction h1{margin:24px 0 0}
+.introduction h2{font:700 clamp(25px,2.35vw,36px)/1.2 var(--font);letter-spacing:-.045em}
+:lang(ko) .introduction h2{font-family:var(--body);letter-spacing:-.04em}
+.introduction p{margin:17px 0 0;max-width:460px;color:#e4eafe;font:500 clamp(17px,1.35vw,21px)/1.65 var(--body);text-wrap:pretty}
+.showcase .action{background:var(--accent);box-shadow:0 4px var(--shade);color:#12172a}
+.showcase .action svg{width:17px}
+.more-scenes{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:#fff}
+.more-scenes:hover{color:var(--accent)}
+.space-window{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#081227 1%,#0a1933ed 20%,#081735ad 43%,#10224a1a 66%,transparent 85%),linear-gradient(0deg,#0e1a3277,transparent 24%),url(girl-in-orbit/lab.webp) 65% 39%/cover}
+.orbit .opening{background:#0a142a}
+.orbit h1{font:500 clamp(47px,4.7vw,75px)/1.15 var(--font);letter-spacing:.035em;color:#fff8e0}
+:lang(ko) .orbit h1{font:550 clamp(61px,6.2vw,97px)/1.2 var(--body);letter-spacing:.075em}
+.orbit-line{display:flex;align-items:center;gap:12px;color:var(--accent);margin:15px 0 17px;width:min(410px,80%)}
+.orbit-line:before,.orbit-line:after{content:"";height:1px;background:linear-gradient(90deg,#edce8c,transparent)}
+.orbit-line:before{width:45px;background:linear-gradient(90deg,transparent,#edce8c)}
+.orbit-line:after{flex:1}
+.orbit-line svg{width:16px;filter:drop-shadow(0 0 6px #fff)}
+.orbit .introduction h2{font-size:clamp(23px,2vw,32px);font-weight:500;color:#ffeac0;letter-spacing:.02em}
+.feature-media{padding:90px 0 104px;background:var(--bg)}
+.feature-media .eyebrow{color:var(--accent)}
+.feature-media .reel-text p{color:var(--sub)}
+.feature-media .reel-text .capture-note{font-size:14px;opacity:.82;margin-top:21px}
+.feature-media .still b{background:var(--accent);color:var(--bg)}
+.feature-media .still small{letter-spacing:0}
+.feature-media h2{color:white}
+.screens{margin-top:78px;border-top:1px solid #ffffff24;padding-top:58px}
+.screens h2{font-size:clamp(30px,3vw,44px)}
+.screens .strip{margin-top:26px}
+.screens .strip button{min-width:0}
+.screens .strip img{height:auto;transition:transform .2s}
+.screens .strip span{color:#f8f9ff}
+.screens .strip button:hover span{color:var(--accent)}
+.screens .strip button:hover img{transform:translateY(-4px)}
+.dj{--accent:#ffcd21;--shade:#c78417;--bg:#131522;--sub:#d4d4ed;--tint:#1c2237}
+.dj .opening{background:radial-gradient(ellipse 41% 78% at 72% 62%,#333765,transparent),#191b2c}
+.dj .opening .wrap{justify-content:space-between}
+.dj h1{font:900 clamp(68px,6.15vw,101px)/.92 var(--font);color:white;letter-spacing:-.07em}
+.dj h1 span{display:block;white-space:nowrap}
+.dj h1 i{font-style:normal;color:var(--accent)}
+.dj h1 span+span i{color:#20b5ee}
+.dj h1 span+span i+i{color:#fa596c}
+.dj h2{margin-top:29px}
+.dj .introduction h2{color:white}
+.dj-machine{flex:none;isolation:isolate;position:relative;display:grid;place-items:center;width:47%}
+.dj-machine img{width:50%;height:auto;border-radius:10%/5.625%;border:5px solid #050614;transform:rotate(7deg);box-shadow:0 0 0 2px #697080,0 18px 40px #05030e88;display:block}
+.record{position:absolute;width:83%;aspect-ratio:1;left:-5%;top:14%;border-radius:50%;background:radial-gradient(circle,#151626 0 2%,#ffcf16 2% 19%,transparent 19.3%),conic-gradient(transparent 39deg,#d9edff4f 40deg,transparent 71deg 209deg,#c0bdff40 238deg,transparent 239deg),repeating-radial-gradient(circle,#0e1021 0 2.9%,#282a40 3% 3.25%);border:2px solid #4a4d60;box-shadow:0 17px 25px #0003;z-index:-1}
+.bricks{position:absolute;display:grid;grid-template-columns:repeat(4,1fr);width:50%;top:9%;left:55%;transform:rotate(7deg);gap:5px;z-index:-2}
+.bricks i{display:block;aspect-ratio:1.2;border-radius:12%;background:#15b5a7}
+.bricks i:nth-child(-n+4){background:#a834d3}
+.bricks i:nth-child(n+5):nth-child(-n+8){background:#20a9ea}
+.bricks i:nth-child(3),.bricks i:nth-child(4),.bricks i:nth-child(8){visibility:hidden}
+.trajectory{position:absolute;top:59%;left:71%;height:4%;width:38%;background:radial-gradient(closest-side,#fff 71%,transparent 75%) left center/14.2857% 100%;transform:rotate(-43deg);z-index:-2}
+.dj .reel{grid-template-columns:1fr 1fr;gap:6%}
+.dj .reel .still{width:min(100%,305px);margin:auto;box-shadow:0 0 0 1px #ffffff30,0 12px 55px #0005}
+.dj .still img,.dj .strip img{aspect-ratio:9/16}
+.dj .strip{max-width:970px;gap:clamp(14px,3vw,46px)}
+.dj .screens{max-width:970px;margin-inline:auto}
+.dj .strip img{border:1px solid #ffffff1b}
+.showcase dialog{background:var(--bg);max-height:94dvh}
+.showcase .view img,.showcase .view video{max-height:calc(94dvh - 66px);object-fit:contain;background:#070917}
+.showcase .portrait-film{width:min(92vw,calc((94dvh - 65px) * .5625))}
+.showcase .modal-title{font-size:14px;gap:10px}
+.showcase .modal-title span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.showcase .modal-title button{flex:none}
+@media(max-width:1050px){
+ .showcase .actions{gap:18px}.showcase .action{padding:0 17px;gap:10px;font-size:15px}
+ .showcase .more-scenes{gap:6px;font-size:15px}
+ .dj h1{font-size:7.3vw}
+ .orbit h1{font-size:4.85vw}
+ .space-window{background-position:73% center}
+ .dj-machine img{width:57%}
+ .feature-media{padding:66px 0 80px}
+}
+@media(min-width:741px) and (max-width:970px){
+ body[data-page=orbit] .top nav,body[data-page=dj] .top nav{position:static;margin-left:auto;margin-right:22px;transform:none;gap:15px}
+ .showcase .introduction{width:52%}
+ .showcase .actions{gap:16px}
+ .showcase .action{padding:0 13px;font-size:14px}
+ .more-scenes{font-size:14px;gap:5px}
+}
+@media(max-width:740px){
+ .opening .wrap{flex-direction:column;min-height:0}
+ .showcase .introduction{text-align:center;width:100%;padding:40px 0 20px}
+ .showcase .introduction p{margin:15px auto 0;font-size:16px;max-width:440px;text-wrap:balance}
+ .introduction h1{margin:20px auto 0}
+ .orbit h1{font-size:clamp(30px,8.4vw,54px)}
+ :lang(ko) .orbit h1{font-size:clamp(44px,11vw,62px)}
+ .orbit-line{margin:10px auto 12px;width:51%}.orbit-line:before{width:auto;flex:1}
+ .category,.showcase .actions{justify-content:center}
+ .category{font-size:13px;gap:7px}
+ .showcase .actions{flex-wrap:wrap;gap:18px}
+ .showcase .action{min-height:46px}
+ .showcase .more-scenes{font-size:14px}
+ .orbit .opening{padding-bottom:63vw}
+ .space-window{inset:auto 0 0;height:66vw;background:linear-gradient(#0a142a,transparent 24%),url(girl-in-orbit/lab.webp) 86% center/cover}
+ .dj h1{font-size:clamp(55px,13.5vw,76px)}
+ .dj h1 span{display:inline}.dj h1 span+span{display:block}
+ .dj .introduction h2{margin-top:20px;font-size:23px}
+ .dj-machine{width:min(79vw,400px);margin:20px auto 54px}
+ .dj-machine img{width:54%}
+ .feature-media{padding:48px 0}
+ .feature-media .reel{grid-template-columns:1fr;gap:26px}
+ .feature-media .reel .still{grid-row:2}
+ .feature-media .reel h2{font-size:clamp(28px,7vw,38px);margin:14px 0}
+ .feature-media .still b{width:50px;font-size:18px}
+ .dj .reel .still{width:min(72vw,290px)}
+ .screens{margin-top:45px;padding-top:35px}
+ .orbit .strip{grid-template-columns:1fr;gap:27px}
+ .dj .strip{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:5px 2px 13px}
+ .dj .strip button{width:min(62vw,245px);flex:none;scroll-snap-align:start}
+}
+@media(max-width:390px){
+ .showcase .action{font-size:14px;padding:0 11px;gap:6px}
+ .showcase .actions{gap:13px}
+ .showcase .more-scenes{font-size:13px}
+}
