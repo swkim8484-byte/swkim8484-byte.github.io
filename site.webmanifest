@@ -1,0 +1,21 @@
+{
+  "name": "GlowPulse Studio",
+  "short_name": "GlowPulse",
+  "display": "browser",
+  "theme_color": "#130528",
+  "background_color": "#130528",
+  "icons": [
+    {
+      "src": "icons/glowpulse-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/glowpulse-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

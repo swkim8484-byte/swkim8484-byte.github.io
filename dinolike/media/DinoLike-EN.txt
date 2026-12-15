@@ -1,0 +1,23 @@
+DinoLike
+GlowPulse Studio · Seoul, South Korea
+PC · Real-time strategy · In development
+
+Build a herd of tiny dinosaurs and lead the hunt in real time.
+
+Yellow keeps an enemy busy while Green fires bone spines from the back. Purple pounces on weakened targets. Baryonyx heals a wounded friend with flowers that bloom underfoot.
+
+Choose how many of each species to bring. Direct the herd as the fight unfolds. A single gene upgrade strengthens every dinosaur of that species.
+
+Screenshots and footage show a game in development. The key art is an illustration, separate from the gameplay captures.
+
+DinoLike-01-Title.png  —  Title screen
+DinoLike-02-Command.png  —  Giving orders
+DinoLike-03-Hunt.png  —  Meadow hunt
+DinoLike-04-Battle.png  —  Herd battle
+DinoLike-Key-Art.png  —  Key art
+DinoLike-Gameplay.mp4  —  Meadow gameplay
+DinoLike-Logo.png  —  Game logo
+DinoLike-Logo.svg  —  Game logo
+GlowPulse-Studio.png  —  Studio logo
+
+Contact  ·  swkim8484@gmail.com
