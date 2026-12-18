@@ -3,6 +3,7 @@
 const page=document.body.dataset.page, press=page==='press', game=page!=='studio', base=game?'../':'', path=base+'assets/';
 const ko=(new URLSearchParams(location.search).get('lang')||document.documentElement.lang)==='ko'; 
 const txt=(en,kr)=>ko?kr:en,lang=ko?'?lang=ko':'';
+const dinoTitle=txt('Dino Rumble','디노 럼블');
 const studio=base+'index.html'+lang;
 const email='swkim8484@gmail.com';
 document.documentElement.lang=ko?'ko':'en';
@@ -20,9 +21,9 @@ const close=svg('<path d="m5 5 14 14M19 5 5 19"/>');
 const burger=svg('<path d="M3 6h18M3 12h18M3 18h18"/>');
 const globe=svg('<circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4" ry="9.7"/><path d="M2.5 12h19"/>');
 const project=page==='orbit'||page==='dj'?makeShowcase({ko,txt,play,down,close,upRight,star}):null;
-document.title=project?project.title+' · GlowPulse':press?txt('DinoLike Press Kit · GlowPulse','디노라이크 프레스킷 · 글로우펄스'):game?'DinoLike · GlowPulse':txt('GlowPulse Studio · Games, apps and stickers','글로우펄스 스튜디오 · 게임, 앱, 이모티콘');
+document.title=project?project.title+' · GlowPulse':press?txt('Dino Rumble Press Kit · GlowPulse','디노 럼블 프레스킷 · 글로우펄스'):game?dinoTitle+' · '+txt('GlowPulse','글로우펄스'):txt('GlowPulse Studio · Games, apps and stickers','글로우펄스 스튜디오 · 게임, 앱, 이모티콘');
 const brand=`<a class="brand" href="${studio}" aria-label="GlowPulse"><img src="${path}pulse.svg" alt="" width="44" height="44">GlowPulse</a>`;
-const links=project?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a href="#scenes">${txt('Screenshots','게임 화면')}</a>`:press?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="index.html${lang}">DinoLike</a><a href="press.html${lang}" aria-current="page">${txt('Press kit','프레스킷')}</a>`:game?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="#herd">${txt('Dinosaurs','공룡 소개')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a class="nav-kit" href="press.html${lang}">${txt('Press kit','프레스킷')}</a>`:`<a href="#in-development">${txt('In development','개발 중')}</a><a href="#works">${txt('Work','작품')}</a><a href="#about">${txt('Studio','스튜디오')}</a>`;
+const links=project?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a href="#scenes">${txt('Screenshots','게임 화면')}</a>`:press?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="index.html${lang}">${dinoTitle}</a><a href="press.html${lang}" aria-current="page">${txt('Press kit','프레스킷')}</a>`:game?`<a href="${studio}#in-development">${txt('All work','전체 작품')}</a><a href="#herd">${txt('Dinosaurs','공룡 소개')}</a><a href="#gameplay">${txt('Gameplay','플레이 영상')}</a><a class="nav-kit" href="press.html${lang}">${txt('Press kit','프레스킷')}</a>`:`<a href="#in-development">${txt('In development','개발 중')}</a><a href="#works">${txt('Work','작품')}</a><a href="#about">${txt('Studio','스튜디오')}</a>`;
 const header=`<header><div class="wrap top">${brand}<nav id="mainNav" aria-label="${txt('Main','주 메뉴')}">${links}<a href="#contact" class="mobile-contact">${txt('Contact','문의')}</a></nav>
 <div class="tools"><div class="lang">${globe}<a class="switch" href="?lang=en" lang="en" ${ko?'':'aria-current="true"'}>EN</a><span></span><a class="switch" href="?lang=ko" lang="ko" ${ko?'aria-current="true"':''}>KO</a></div>
 <a class="contact-link" href="#contact">${txt('Contact','문의하기')} ${upRight}</a>
@@ -32,7 +33,7 @@ const footer=`<footer id="contact"><div class="wrap">
 <h2>${txt('Say hello.','편하게 연락 주세요.')} <i>${heart}</i></h2></div>
 <a class="email" href="mailto:${email}">${email} ${upRight}</a></div>
 <div class="fine">${brand}<span>© 2026 GlowPulse Studio</span><a href="https://www.notion.so/Privacy-Policy-2815e5ca5464808eb1abf8ef8fff0446" rel="noreferrer" target="_blank">${txt('Privacy policy','개인정보 처리방침')}</a></div></div></footer>`;
-const logo=`<img alt="DinoLike" class="logotype" src="${path}dinolike.svg">`;
+const logo=`<img alt="${dinoTitle}" class="logotype" src="${path}dinolike.svg?v=rumble1">`;
 const label=x=>Array.isArray(x)?txt(...x):x;
 const types={all:['All','전체'],game:['Games','게임'],app:['Apps','앱'],sticker:['Stickers','이모티콘']};
 const workPic=w=>{
@@ -82,36 +83,37 @@ const herd=[
  ['bary','Baryonyx','바리오닉스','Melee · Slash  /  Healer','근접 · 베기  /  식물 치유','Baryonyx tosses a seed to the nearby friend with the lowest health percentage. Four flowers bloom as the friend heals.','주변에서 남은 체력 비율이 가장 낮은 동료에게 씨앗을 던져요. 동료의 발밑에 꽃 네 송이가 피어나며 체력을 회복해요.']
 ];
 const sprite=(id)=>`<span class="sprite ${id}"><img draggable="false" alt="" src="${path+id}.png"></span>`;
+const gameShot=id=>path+id+'.png'+(id==='title'?'?v=rumble1':'');
 const shots=[['command','Lead the pack','무리 지휘'],['team','A clash in the meadow','초원에서의 전투'],['title','Title screen','타이틀 화면']];
 const downloadIcon=svg('<path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/>');
 const pressPage=()=>{
  const {items,about,mb}=kitData,copy=about[ko?0:1];
  const link=(n,tag)=>`<a href="${items[n][0]}" download="${items[n][1]}" aria-label="${items[n][ko?2:3]} ${tag} ${txt('download','다운로드')}">${tag} ${downloadIcon}</a>`;
  const row=(n,tag)=>`<div><strong>${items[n][ko?2:3]}</strong>${link(n,tag)}</div>`;
- const back=`<a class="press-back" href="index.html${lang}">${arrow} ${txt('Back to DinoLike','디노라이크 소개')}</a>`;
+ const back=`<a class="press-back" href="index.html${lang}">${arrow} ${txt('Back to Dino Rumble','디노 럼블 소개')}</a>`;
  return `<main class="press">
  <section class="kit-intro"><div class="wrap">
- <div class="kit-words">${back}<h1>${txt('DinoLike Press Kit','디노라이크 프레스킷')}</h1>
+ <div class="kit-words">${back}<h1>${txt('Dino Rumble Press Kit','디노 럼블 프레스킷')}</h1>
  <div class="kit-facts">${copy[2]}</div><p>${txt('Pick your herd, lead the hunt, and evolve your dinosaurs together. Each species brings a different tactic to the fight.','공룡마다 싸우는 방식이 다릅니다. 나만의 무리를 꾸리고 사냥을 지휘하며, 유전자를 강화해 같은 종의 공룡을 함께 키우세요.')}</p>
- <a class="action kit-zip" href="media/DinoLike-Press-Kit.zip?v=topview4" download="DinoLike-Press-Kit.zip">${downloadIcon} ${txt('Download press kit','프레스킷 전체 받기')} <small>ZIP · ${mb} MB</small></a></div>
+ <a class="action kit-zip" href="media/DinoLike-Press-Kit.zip?v=rumble1" download="Dino-Rumble-Press-Kit.zip">${downloadIcon} ${txt('Download press kit','프레스킷 전체 받기')} <small>ZIP · ${mb} MB</small></a></div>
  <figure><img src="../assets/meadow-herd.webp?v=topview4" alt="${txt('A top-down view of Yellow leading Green and Purple across the meadow','위에서 내려다본 초원길과 대장 노랑이를 따라가는 초록이와 보라')}"><figcaption>${row(4,'PNG')}</figcaption></figure></div></section>
  <section class="kit-files wrap">
  <h2>${flower} ${txt('Screenshots','게임 스크린샷')}</h2>
- <p class="hint">${txt('Captured during development','개발 중인 게임 화면')} · 1920 × 1080</p>
+ <p class="hint">${txt('Captured during development','개발 중인 게임 화면')} · 640 × 480 / 1920 × 1080</p>
  <div class="kit-shots">${[0,1,2,3].map(i=>`<figure><a href="${items[i][0]}" target="_blank" rel="noopener" aria-label="${items[i][ko?2:3]} ${txt('open full size','원본 보기')}"><img src="${items[i][0]}" alt="${items[i][ko?2:3]}"></a><figcaption>${row(i,'PNG')}</figcaption></figure>`).join('')}</div>
  <div class="kit-more"><div>
  <h2>${flower} ${txt('Gameplay','플레이 영상')}</h2>
  <video controls playsinline muted preload="none" poster="../assets/meadow.png" src="../assets/meadow.mp4" aria-label="${txt('Meadow gameplay','초원 플레이 영상')}"></video>
  <div class="video-cap">${row(5,'MP4')}</div></div>
  <div><h2>${flower} ${txt('Logos','로고')}</h2>
- <div class="logos"><figure><span>${logo}</span><figcaption><div><strong>DinoLike</strong>${link(6,'PNG')}${link(7,'SVG')}</div></figcaption></figure>
+ <div class="logos"><figure><span>${logo}</span><figcaption><div><strong>${dinoTitle}</strong>${link(6,'PNG')}${link(7,'SVG')}</div></figcaption></figure>
  <figure><span><img src="../assets/works/full.png" alt="GlowPulse Studio"></span><figcaption><div><strong>GlowPulse</strong>${link(8,'PNG')}</div></figcaption></figure></div></div></div>
  <article class="kit-brief"><div><h2>${flower} ${txt('About the game','게임 소개')}</h2><p class="hint">${txt('Developer','개발')} · GlowPulse Studio</p>
- <div class="kit-text-links"><a href="media/DinoLike-KO.txt" download lang="ko">한글 소개 ${downloadIcon}</a><a href="media/DinoLike-EN.txt" download lang="en">English ${downloadIcon}</a></div></div>
+ <div class="kit-text-links"><a href="media/DinoLike-KO.txt?v=rumble1" download="Dino-Rumble-KO.txt" lang="ko">한글 소개 ${downloadIcon}</a><a href="media/DinoLike-EN.txt?v=rumble1" download="Dino-Rumble-EN.txt" lang="en">English ${downloadIcon}</a></div></div>
  <div><p>${copy[4]}</p><p>${copy[5]}</p></div></article>
  </section></main>`
 };
-const pressBar=`<a class="kit-entry" href="press.html${lang}"><span>${flower} ${txt('DinoLike Press Kit','디노라이크 프레스킷')}</span><span>${txt('Logos, screenshots and video','로고, 스크린샷, 영상 받기')} ${arrow}</span></a>`;
+const pressBar=`<a class="kit-entry" href="press.html${lang}"><span>${flower} ${txt('Dino Rumble Press Kit','디노 럼블 프레스킷')}</span><span>${txt('Logos, screenshots and video','로고, 스크린샷, 영상 받기')} ${arrow}</span></a>`;
 
 const gameView=`<main><section class="hero valley"><div class="scenery"></div><div class="wrap"><div class="copy">
 <h1>${logo}</h1>
@@ -130,9 +132,9 @@ const gameView=`<main><section class="hero valley"><div class="scenery"></div><d
 <h2>${txt('Lead the hunt.','사냥을 지휘하세요.')}</h2>
 <p>${txt('Charge in with Yellow while Green fires from behind. Spend a gene point on Green and every Green in the herd grows stronger.','노랑이가 달려드는 동안 초록이는 뒤에서 뼈가시를 쏴요. 초록이에게 유전자 포인트를 쓰면 무리의 모든 초록이가 함께 강해져요.')}</p>
 <div class="details">${plan} PC <span>/</span> ${txt('Real-time strategy','실시간 전략')} <span>/</span> ${txt('In development','개발 중')}</div></div></div>
-<div class="strip">${shots.map(([id,n,k],i)=>`<button data-photo="${i}"><img alt="${txt(n,k)}" src="${path+id}.png"><span>${txt(n,k)} ${upRight}</span></button>`).join('')}</div>
+<div class="strip">${shots.map(([id,n,k],i)=>`<button data-photo="${i}"><img alt="${txt(n,k)}" src="${gameShot(id)}"><span>${txt(n,k)} ${upRight}</span></button>`).join('')}</div>
 ${pressBar}</div></section>
-<dialog id="player" aria-label="${txt('DinoLike media','디노라이크 미디어')}"><div class="modal-title"><span></span><button aria-label="${txt('Close','닫기')}">${close}</button></div><div class="view"></div></dialog></main>`;
+<dialog id="player" aria-label="${txt('Dino Rumble media','디노 럼블 미디어')}"><div class="modal-title"><span></span><button aria-label="${txt('Close','닫기')}">${close}</button></div><div class="view"></div></dialog></main>`;
 const root=document.querySelector('#site');root.innerHTML=header+(project?project.html:press?pressPage():game?gameView:home)+footer;
 const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 all('.switch').forEach(el=>{el.addEventListener('click',()=>{el.href=el.getAttribute('href')+location.hash})});
@@ -219,8 +221,8 @@ const dialog=q('dialog'),view=q('.view');
 function show(photo){
  const isMovie=photo==null,shot=(project?project.shots:shots)[photo];
  const movie=project?'gameplay.mp4':path+'meadow.mp4',poster=project?project.poster:path+'meadow.png';
- q('.modal-title span').textContent=(project?project.title:'DinoLike')+'  /  '+(isMovie?txt('Gameplay','플레이 영상'):txt(shot[1],shot[2]));
- view.innerHTML=isMovie?`<video controls playsinline ${page==='dj'?'':'muted'} ${project?'':'loop'} src="${movie}" poster="${poster}"></video>`:`<img src="${project?shot[0]:path+shot[0]+'.png'}" alt="${txt(shot[1],shot[2])}">`;
+ q('.modal-title span').textContent=(project?project.title:dinoTitle)+'  /  '+(isMovie?txt('Gameplay','플레이 영상'):txt(shot[1],shot[2]));
+ view.innerHTML=isMovie?`<video controls playsinline ${page==='dj'?'':'muted'} ${project?'':'loop'} src="${movie}" poster="${poster}"></video>`:`<img src="${project?shot[0]:gameShot(shot[0])}" alt="${txt(shot[1],shot[2])}">`;
  dialog.showModal();
  if(isMovie){
    const video=view.querySelector('video');

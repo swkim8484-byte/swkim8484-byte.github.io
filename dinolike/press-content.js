@@ -1,50 +1,50 @@
 const kitData = {
  "items": [
   [
-   "../assets/title.png",
-   "DinoLike-01-Title.png",
+   "../assets/title.png?v=rumble1",
+   "Dino-Rumble-01-Title.png",
    "타이틀 화면",
    "Title screen"
   ],
   [
    "../assets/command.png",
-   "DinoLike-02-Command.png",
+   "Dino-Rumble-02-Command.png",
    "무리 지휘",
    "Giving orders"
   ],
   [
    "../assets/team.png",
-   "DinoLike-03-Hunt.png",
+   "Dino-Rumble-03-Hunt.png",
    "초원 사냥",
    "Meadow hunt"
   ],
   [
    "../assets/meadow.png",
-   "DinoLike-04-Battle.png",
+   "Dino-Rumble-04-Battle.png",
    "무리 전투",
    "Herd battle"
   ],
   [
    "../assets/valley.png?v=topview4",
-   "DinoLike-Key-Art.png",
+   "Dino-Rumble-Key-Art.png",
    "대표 일러스트",
    "Key art"
   ],
   [
    "../assets/meadow.mp4",
-   "DinoLike-Gameplay.mp4",
+   "Dino-Rumble-Gameplay.mp4",
    "초원 플레이 영상",
    "Meadow gameplay"
   ],
   [
-   "media/DinoLike-Logo.png",
-   "DinoLike-Logo.png",
+   "media/DinoLike-Logo.png?v=rumble1",
+   "Dino-Rumble-Logo.png",
    "게임 로고",
    "Game logo"
   ],
   [
-   "../assets/dinolike.svg",
-   "DinoLike-Logo.svg",
+   "../assets/dinolike.svg?v=rumble1",
+   "Dino-Rumble-Logo.svg",
    "게임 로고",
    "Game logo"
   ],
@@ -57,7 +57,7 @@ const kitData = {
  ],
  "about": [
   [
-   "DinoLike",
+   "디노 럼블",
    "글로우펄스 스튜디오 · 서울, 대한민국",
    "PC · 실시간 전략 · 개발 중",
    "작은 공룡들을 모아 무리를 꾸리고, 사냥터에서 실시간으로 지휘하는 전략 게임입니다.",
@@ -67,7 +67,7 @@ const kitData = {
    "문의"
   ],
   [
-   "DinoLike",
+   "Dino Rumble",
    "GlowPulse Studio · Seoul, South Korea",
    "PC · Real-time strategy · In development",
    "Build a herd of tiny dinosaurs and lead the hunt in real time.",
@@ -77,5 +77,5 @@ const kitData = {
    "Contact"
   ]
  ],
- "mb": "4.6"
+ "mb": "4.5"
 };

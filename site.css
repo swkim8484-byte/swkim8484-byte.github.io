@@ -422,7 +422,7 @@ body[data-page=studio] .top nav{position:static;margin-left:auto;margin-right:cl
  .intro .sweep .motto{font-size:15.5px}
 }
 
-/* DinoLike press kit */
+/* Dino Rumble press kit */
 body[data-page="game"] .nav-kit{color:#ffe699}
 .kit-entry,.kit-entry span,.press-back,.press h2,.press figcaption>div,.video-cap>div,.press figcaption a,.video-cap a,.kit-text-links,.kit-text-links a{display:flex;align-items:center}
 .kit-entry{margin-top:48px;padding:25px 0 0;border-top:1px solid #ffffff40;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#fff9df}
@@ -454,6 +454,8 @@ body[data-page="game"] .nav-kit{color:#ffe699}
 .kit-shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:23px}
 .kit-shots img{border-radius:10px;aspect-ratio:16/9;transition:transform .18s}
 .kit-shots figure>a{display:block}
+.strip img[src*="/title.png"],.kit-shots img[src*="/title.png"]{object-fit:contain;background:#fff3d6}
+.view img[src*="/title.png"]{max-height:80vh;object-fit:contain;image-rendering:pixelated}
 .kit-shots figure>a:hover img{transform:translateY(-3px)}
 .kit-shots figcaption>div{margin-top:6px}
 .kit-more,.kit-brief{display:grid;grid-template-columns:1fr 1.14fr;gap:5%;border-top:1px solid #e0e6d8;margin-top:46px;padding-top:48px}

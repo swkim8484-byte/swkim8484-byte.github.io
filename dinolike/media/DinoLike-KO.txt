@@ -1,4 +1,4 @@
-DinoLike
+디노 럼블
 글로우펄스 스튜디오 · 서울, 대한민국
 PC · 실시간 전략 · 개발 중
 
@@ -10,14 +10,14 @@ PC · 실시간 전략 · 개발 중
 
 스크린샷과 영상은 개발 중인 게임의 모습입니다. 대표 일러스트는 게임 화면과 구분해 주세요.
 
-DinoLike-01-Title.png  —  타이틀 화면
-DinoLike-02-Command.png  —  무리 지휘
-DinoLike-03-Hunt.png  —  초원 사냥
-DinoLike-04-Battle.png  —  무리 전투
-DinoLike-Key-Art.png  —  대표 일러스트
-DinoLike-Gameplay.mp4  —  초원 플레이 영상
-DinoLike-Logo.png  —  게임 로고
-DinoLike-Logo.svg  —  게임 로고
+Dino-Rumble-01-Title.png  —  타이틀 화면
+Dino-Rumble-02-Command.png  —  무리 지휘
+Dino-Rumble-03-Hunt.png  —  초원 사냥
+Dino-Rumble-04-Battle.png  —  무리 전투
+Dino-Rumble-Key-Art.png  —  대표 일러스트
+Dino-Rumble-Gameplay.mp4  —  초원 플레이 영상
+Dino-Rumble-Logo.png  —  게임 로고
+Dino-Rumble-Logo.svg  —  게임 로고
 GlowPulse-Studio.png  —  스튜디오 로고
 
 문의  ·  swkim8484@gmail.com
